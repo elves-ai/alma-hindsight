@@ -1,5 +1,9 @@
 # Alma Hindsight
 
+简体中文 · [English](README.en.md) · [下载发布版](https://github.com/elves-ai/alma-hindsight/releases/latest) · [MIT 许可证](LICENSE)
+
+**离线安装**：下载 Release 中的 `alma-hindsight-2.1.0.zip`，将解压出的 `alma-hindsight/` 文件夹放进 Alma 插件目录并刷新。确认 `manifest.json` 和 `main.js` 直接位于该文件夹内，不要多套一层目录。
+
 在 Alma 回复前，从本机 Hindsight 取回与当前问题相关的记忆。插件只做召回，不会同步聊天记录、写入记忆或安装后台采集任务。新安装默认不授权任何模型提供商。
 
 ## 安装

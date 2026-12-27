@@ -2,6 +2,7 @@
   "id": "alma-hindsight",
   "name": "Alma Hindsight",
   "version": "2.1.0",
+  "license": "MIT",
   "author": {
     "name": "elves-ai"
   },
