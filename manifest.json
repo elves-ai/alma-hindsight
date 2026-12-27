@@ -1,0 +1,40 @@
+{
+  "id": "alma-hindsight",
+  "name": "Alma Hindsight",
+  "version": "2.1.0",
+  "author": {
+    "name": "elves-ai"
+  },
+  "description": "按提供商授权，从本机 Hindsight 召回工作或个人记忆。Local recall for private Alma chats.",
+  "type": [
+    "transform",
+    "ui"
+  ],
+  "main": "main.js",
+  "engines": {
+    "alma": ">=0.4.3098"
+  },
+  "activationEvents": [
+    "onStartup"
+  ],
+  "permissions": [
+    "chat:read",
+    "network:localhost",
+    "network:fetch",
+    "notifications",
+    "settings:read"
+  ],
+  "repository": "https://github.com/elves-ai/alma-hindsight",
+  "contributes": {
+    "configuration": {
+      "title": "Alma Hindsight",
+      "properties": {
+        "bankId": {
+          "type": "string",
+          "default": "personal-main",
+          "description": "Local Hindsight bank ID / 本机记忆库 ID"
+        }
+      }
+    }
+  }
+}

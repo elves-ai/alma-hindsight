@@ -1,0 +1,10 @@
+node_modules/
+*.log
+*.tsbuildinfo
+.env*
+.npmrc
+storage.json
+plugin-storage/
+.alma/
+.DS_Store
+coverage/
